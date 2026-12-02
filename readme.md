@@ -324,6 +324,8 @@ Key stats:
 
 ### Platforms with MCP Support
 
+- **[BatchData](https://mcp.batchdata.com)** — Hosted MCP server for U.S. property data: property search and lookup, skip tracing, comparables, and address and phone checks.
+
 - **Claude / Claude.ai** — MCP client; connect any MCP server to Claude
 - **OpenClaw** — MCP via the skills and tools ecosystem
 - **Zapier** — MCP server; call Zaps from any AI agent
