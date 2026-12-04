@@ -72,6 +72,8 @@ Key stats:
 
 - **[Automatisch](https://automatisch.io/)** — *[Review](https://productivity.directory/automatisch)* — Open-source self-hosted Zapier alternative.
 
+- **[FastHook](https://www.fasthook.io/)** — Build multi-step workflows that connect apps and APIs using webhooks, app triggers, and conditional branches.
+
 - **[Huginn](https://github.com/huginn/huginn)** — *[Review](https://productivity.directory/huginn)* — Self-hosted agents that monitor the web and automate tasks on your own server.
 
 - **[IFTTT](https://ifttt.com/)** — *[Review](https://productivity.directory/ifttt)* — Simple automation for web services, IoT, and smart devices. 1,000+ integrations.
