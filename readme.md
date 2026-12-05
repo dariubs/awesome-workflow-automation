@@ -321,6 +321,7 @@ Key stats:
 - **[MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)** — Official TypeScript SDK for building MCP servers and clients
 - **[MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)** — Official Python SDK
 - **[Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)** — Community-curated list of 500+ MCP servers
+- **[Tivrin Workflow Templates](https://github.com/Tivrin/tivrin-n8n-zapier-make-workflows)** — MIT-licensed importable n8n, Make.com, Activepieces, Pipedream, and Zapier JSON templates consuming Tivrin's zero-auth Streamable HTTP MCP server (`https://tivrin.com/mcp/public`), OpenAPI 3.1 API, and 8 job RSS feeds
 
 ### Platforms with MCP Support
 
