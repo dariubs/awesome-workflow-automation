@@ -477,6 +477,7 @@ Key stats:
 - 🤖 [**AI Agentic Frameworks Guide**](https://www.agentically.sh/ai-agentic-frameworks/) — Comprehensive framework comparison
 - 📦 [**Product Hunt: AI Agent Automation**](https://www.producthunt.com/categories/ai-agent-automation) — Latest AI agent launches
 - 🌐 [**Firecrawl Blog**](https://www.firecrawl.dev/blog) — Browser agent guides and web automation news
+- 📦 [**Export AI n8n Workflows**](https://github.com/zidliu11-ops/export-ai-n8n-workflows) — 5 MIT-licensed, import-ready n8n JSON workflow templates for B2B inquiry BOM quoting, Shopify/Alibaba batch listing, 17TRACK logistics alerts, lead research, and social scheduling
 
 ---
 
