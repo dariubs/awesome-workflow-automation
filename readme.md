@@ -321,6 +321,7 @@ Key stats:
 - **[MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)** — Official TypeScript SDK for building MCP servers and clients
 - **[MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)** — Official Python SDK
 - **[Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)** — Community-curated list of 500+ MCP servers
+- **[StructMint Automation Kit](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit)** — MIT-licensed 17 n8n & 6 Make.com workflow templates plus a zero-auth-discovery Streamable HTTP MCP server (`https://structmint-mcp.denkiz-aurora-web.workers.dev/mcp`) and `SKILL.md` for PDF OCR/table diffs, Google Sheets upsert, WebP media sync, Whisper transcription, and Lighthouse CWV audits.
 
 ### Platforms with MCP Support
 
