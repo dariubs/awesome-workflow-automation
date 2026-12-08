@@ -334,6 +334,7 @@ Key stats:
 - **Pipedream** — MCP server with 10,000+ tools
 - **Playwright MCP** — Browser automation accessible via MCP
 - **Langflow** — Build and deploy MCP servers visually
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** — MIT-licensed Streamable HTTP MCP servers (keyless docs + Ed25519 prepaid spend-only) for automated virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards
 
 ---
 
