@@ -94,6 +94,8 @@ Key stats:
 
 - **[Kissflow](https://kissflow.com/)** — Low-code platform with AI natural language workflow creation and predictive workflow optimization.
 
+- **[Copycull for Google Sheets](https://addons.greatwork.company/sheets-dedupe)** — Copycull finds duplicate rows in Google Sheets and duplicate responses in Forms, shows every group first, then highlights, moves, deletes or merges them. Backs up before removing anything.
+
 ---
 
 ## 🧠 AI-Powered Automation Platforms
