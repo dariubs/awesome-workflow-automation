@@ -394,6 +394,7 @@ Key stats:
 - [**7 AI Workflow Automation Trends**](https://kissflow.com/workflow/7-workflow-automation-trends-every-it-leader-must-watch-in-2025/) — Kissflow
 - [**Best AI Workflow Automation Tools**](https://blog.n8n.io/best-ai-workflow-automation-tools/) — n8n Blog
 - [**10 Best AI Automation Platforms**](https://www.lindy.ai/blog/ai-automation-platform) — Lindy
+- [**Zapier vs Make vs n8n: Pricing, Learning Curve & Self-Hosting Compared**](https://honokasoftware-ai.github.io/automation-tools/zapier-vs-make-vs-n8n.html) — Honoka Software
 
 ### AI Agents
 - [**Best AI Agents**](https://www.datacamp.com/blog/best-ai-agents) — DataCamp
