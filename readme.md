@@ -244,6 +244,7 @@ Key stats:
 - **[Firecrawl](https://www.firecrawl.dev/)** — Web data layer for AI agents. Search the web, navigate pages, and extract structured data from any website. Used inside OpenClaw and many agent stacks.
 
 - **[ZenML](https://github.com/zenml-io/zenml)** — MLOps + LLMOps framework. Manages the production lifecycle of agents — the "outer loop" that LangChain and CrewAI leave unaddressed.
+- **[OLEG x402 Audit Tools](https://x402.fored.id/)** — 89 machine-paid Base USDC (x402 v2.18) security, DevSecOps, Web3 & OpenAPI audit endpoints + 173 remote MCP tools (`https://x402.fored.id/mcp`) with zero API keys.
 
 ---
 
