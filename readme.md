@@ -331,6 +331,7 @@ Key stats:
 - **Make** — MCP server option
 - **Cursor** — MCP client
 - **Claude Code** — MCP client; extend coding workflows with external services
+- **Floo** — MCP server; build and run production web apps with your agent (hosting, Postgres, auth, scheduled jobs and storage) through 40 tools over remote Streamable HTTP.
 - **Pipedream** — MCP server with 10,000+ tools
 - **Playwright MCP** — Browser automation accessible via MCP
 - **Langflow** — Build and deploy MCP servers visually
