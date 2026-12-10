@@ -382,6 +382,7 @@ Key stats:
 - **[Miro](https://miro.com/)** — Collaborative online whiteboard with workflow visualization and AI features.
 
 - **[draw.io](https://www.drawio.com/)** — Free, open-source diagramming for workflows, architecture diagrams, and flowcharts.
+- [Ideoy](https://ideoy.com/) - AI visual ideation, diagramming, and creative workflow tool.
 
 ---
 
