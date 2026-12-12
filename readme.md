@@ -124,6 +124,8 @@ Key stats:
 
 - **[Agent Builder](https://productivity.directory/agent-builder)** — *[Review](https://productivity.directory/agent-builder)* — Build your own custom AI assistants with OpenAI's no-code Agent Builder.
 
+- **[TulipFarm](https://tulipfarm.ai)** — Open-source (AGPL-3.0), self-hostable workspace where AI agents run business operations from shared data tables, knowledge and durable Temporal workflows, with human approval steps and Slack, Google Workspace, GitHub and MCP integrations.
+
 ---
 
 ## 🤖 AI Agent Platforms
