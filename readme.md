@@ -334,6 +334,7 @@ Key stats:
 - **Pipedream** — MCP server with 10,000+ tools
 - **Playwright MCP** — Browser automation accessible via MCP
 - **Langflow** — Build and deploy MCP servers visually
+- **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** — Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`) and HTTP x402 Base USDC router for autonomous physical USPS mail (postcards, First-Class letters, Certified Mail, checks, EDDM) and custom-domain agent email.
 
 ---
 
