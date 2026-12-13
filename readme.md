@@ -271,6 +271,8 @@ Key stats:
 
 - **[Apify](https://apify.com/)** — Full web automation platform. Cloud actors, proxy management, scheduling, and an official MCP server for AI agent integration.
 
+- **[Grip (gripui)](https://gripui.com/go/gh-workflow-auto?to=pricing)** — Local browser automation infrastructure (CLI and stdio MCP server) that drives local Chrome over CDP or Firefox over WebDriver BiDi via structured page state and numbered action refs, with mid-run human handoff for logins, 2FA, and CAPTCHAs. Runs locally rather than as a hosted cloud farm. Paid commercial license ($79/yr Solo Dev, $499/yr Pro Runner; no free tier).
+
 - **[Steel](https://steel.dev/)** — Open-source browser infrastructure built specifically for AI agents.
 
 - **[Hyperbrowser](https://hyperbrowser.ai/)** — AI-native browser platform combining natural language commands with Playwright reliability. YC-backed.
