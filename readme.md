@@ -328,6 +328,7 @@ Key stats:
 - **OpenClaw** — MCP via the skills and tools ecosystem
 - **Zapier** — MCP server; call Zaps from any AI agent
 - **n8n** — MCP server support built in
+- [Lead Scorer](https://lead-scorer.com/docs/mcp) - Connects AI agents to a B2B workspace through OAuth to monitor posts and comments, schedule approved LinkedIn content, score prospects, and track sales opportunities through closing.
 - **Make** — MCP server option
 - **Cursor** — MCP client
 - **Claude Code** — MCP client; extend coding workflows with external services
