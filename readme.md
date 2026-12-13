@@ -94,6 +94,8 @@ Key stats:
 
 - **[Kissflow](https://kissflow.com/)** — Low-code platform with AI natural language workflow creation and predictive workflow optimization.
 
+- **[Crispwell for Google Docs](https://addons.greatwork.company/docs-writing-style)** — Readability grade, writing style highlights and SEO checks inside Google Docs: long sentences, passive voice, adverbs, filler, cliches and consistency. Free trial, then $30/mo or $120/yr.
+
 ---
 
 ## 🧠 AI-Powered Automation Platforms
