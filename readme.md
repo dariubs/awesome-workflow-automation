@@ -253,6 +253,8 @@ Key stats:
 
 ### AI Browser Agents
 
+- **[Cotton for No-code Builders](https://www.heycotton.app/for/no-code-builders)** — Chrome extension for no-code builders and automation consultants: show Cotton a job once on any website and it does every row, inside the apps you build on. It drafts, fills in and gets things ready, but never sends, posts, pays or deletes on its own — you press the button. Freemium, from $15/month. *(Built by the submitter.)*
+
 - **[Browser-Use](https://github.com/browser-use/browser-use)** ⭐ 60K+ stars — Open-source Python library. Makes websites accessible to AI agents using a DOM + Vision hybrid approach. Works with Claude, GPT, Gemini, and local Ollama models. MIT license.
 
 - **[Skyvern](https://github.com/Skyvern-AI/skyvern)** ⭐ 10K+ stars — Vision LLM-based browser automation. Playwright-compatible SDK plus a no-code workflow builder. Best for form fills, logins, downloads, and RPA-style tasks.
