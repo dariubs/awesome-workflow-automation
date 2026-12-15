@@ -326,6 +326,7 @@ Key stats:
 
 - **Claude / Claude.ai** — MCP client; connect any MCP server to Claude
 - **OpenClaw** — MCP via the skills and tools ecosystem
+- [SeoByAgents](https://seobyagents.com/docs) - SEO and AI-visibility research workflows through hosted MCP, CLI and API; paid data credits.
 - **Zapier** — MCP server; call Zaps from any AI agent
 - **n8n** — MCP server support built in
 - **Make** — MCP server option
@@ -336,6 +337,7 @@ Key stats:
 - **Langflow** — Build and deploy MCP servers visually
 
 ---
+
 
 ## 📊 Data Pipeline & Workflow Orchestration
 
