@@ -120,6 +120,8 @@ Key stats:
 
 - **[Sintra AI](https://sintra.ai/)** — A team of specialized AI helpers for marketing, customer support, sales, recruiting, and data analysis.
 
+- **[Autotouch AI](https://www.autotouch.ai/)** — AI-first sales engagement and outbound workflow automation platform for B2B lead enrichment, email, and LinkedIn sequencing.
+
 - **[Wordware](https://www.wordware.ai/)** — AI agent builder using natural language. Teams can build and share agents without writing code.
 
 - **[Agent Builder](https://productivity.directory/agent-builder)** — *[Review](https://productivity.directory/agent-builder)* — Build your own custom AI assistants with OpenAI's no-code Agent Builder.
