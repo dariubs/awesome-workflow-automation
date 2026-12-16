@@ -334,6 +334,7 @@ Key stats:
 - **Pipedream** — MCP server with 10,000+ tools
 - **Playwright MCP** — Browser automation accessible via MCP
 - **Langflow** — Build and deploy MCP servers visually
+- [Zumpo](https://zumpo.io/mcp) - Prepare social posts in an MCP client and review proposed changes in the browser.
 
 ---
 
