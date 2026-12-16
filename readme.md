@@ -94,6 +94,8 @@ Key stats:
 
 - **[Kissflow](https://kissflow.com/)** — Low-code platform with AI natural language workflow creation and predictive workflow optimization.
 
+- **[Sluicewell for HighLevel](https://hl.greatwork.company/leads)** — Sluicewell routes each lead to the right client account by ZIP, radius, hours, caps and prepaid credits, with a ledger of every delivery and no lead sent twice. 14-day trial, then $197/mo.
+
 ---
 
 ## 🧠 AI-Powered Automation Platforms
