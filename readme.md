@@ -140,6 +140,8 @@ Key stats:
 
 - **[OpenPaw](https://github.com/daxaur/openpaw)** — Turns Claude Code into a personal assistant with 38 skills — email, calendar, Spotify, smart home, Slack, GitHub, and more. One command (`npx pawmode`) to install. No daemon, no cloud, MIT license.
 
+- **[computer-use-mini](https://github.com/joenayer/computer-use-mini)** — Single ~8 MB zero-unsafe Rust MCP server + Chrome MV3 extension for signed-in Chrome, background desktop GUI, persistent PTY shells, and local files. MIT/Apache-2.0, runs 100% locally with per-agent capability URLs and audit log.
+
 #### 🦞 Awesome OpenClaw Resources
 
 - **[Awesome OpenClaw Skills](https://github.com/VoltAgent/awesome-openclaw-skills)** — Community registry of 5,700+ skills for OpenClaw
