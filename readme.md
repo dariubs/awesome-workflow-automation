@@ -94,6 +94,8 @@ Key stats:
 
 - **[Kissflow](https://kissflow.com/)** — Low-code platform with AI natural language workflow creation and predictive workflow optimization.
 
+- **[Kickwell for HighLevel](https://hl.greatwork.company/onboarding)** — Kickwell sends each new client a private, branded checklist link with no login. Logos, brand colors, hours, domain and texting details save straight into their account. 14-day free trial, then $97/mo.
+
 ---
 
 ## 🧠 AI-Powered Automation Platforms
