@@ -173,6 +173,8 @@ Key stats:
 
 - **[Microsoft Power Automate](https://flow.microsoft.com/)** — *[Review](https://productivity.directory/microsoft-power-automate)* — Enterprise automation within the Microsoft 365 ecosystem. AI Builder, cloud flows, and desktop flows.
 
+- **[Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/)** - Managed AI agents for businesses, IT teams, and MSPs handling phones, inbox, meeting follow-through, weekly reporting, site watch, and lab-tested read-only AI DBA health checks with human sign-off.
+
 - **[IBM watsonx.ai](https://www.ibm.com/watsonx)** — Enterprise AI platform for building and deploying agents adapted to org-specific data.
 
 - **[Appian](https://www.appian.com/)** — Low-code process automation for enterprise workflows.
