@@ -163,6 +163,8 @@ Key stats:
 
 - **[Agentforce (Salesforce)](https://www.salesforce.com/agentforce/)** — Salesforce's agentic AI platform. Deploy AI agents directly inside Slack as virtual teammates.
 
+- **[Kioskwell for HighLevel](https://hl.greatwork.company/directory/)** — Kioskwell runs a local business directory inside your CRM: search, map, owner claims, featured listings sold with your own products, and every visitor request saved as a contact. From $249/mo.
+
 ### 🏢 Enterprise AI Automation
 
 - **[UiPath](https://www.uipath.com/)** — Leading enterprise RPA + AI platform. Combines bots, AI, and process mining at scale.
