@@ -477,6 +477,7 @@ Key stats:
 - 🤖 [**AI Agentic Frameworks Guide**](https://www.agentically.sh/ai-agentic-frameworks/) — Comprehensive framework comparison
 - 📦 [**Product Hunt: AI Agent Automation**](https://www.producthunt.com/categories/ai-agent-automation) — Latest AI agent launches
 - 🌐 [**Firecrawl Blog**](https://www.firecrawl.dev/blog) — Browser agent guides and web automation news
+- ⚡ [**n8n AI Growth Workflows (Lite)**](https://github.com/Owen7563stu/n8n-ai-growth-workflows-lite) — Free MIT-licensed n8n 1.x starter workflows for Hacker News buying-intent radar, SaaS pricing monitoring, and B2B lead ICP qualification (zero API keys required)
 
 ---
 
