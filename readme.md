@@ -321,6 +321,7 @@ Key stats:
 - **[MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)** — Official TypeScript SDK for building MCP servers and clients
 - **[MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)** — Official Python SDK
 - **[Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)** — Community-curated list of 500+ MCP servers
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Platforms with MCP Support
 
