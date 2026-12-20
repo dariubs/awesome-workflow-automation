@@ -303,6 +303,8 @@ Key stats:
 
 - **[Augment Code](https://www.augmentcode.com/)** — The first AI coding assistant to achieve ISO/IEC 42001 certification for AI management systems.
 
+- **[codex go](https://github.com/chongyangzhang92-hub/codex-go)** — Open-source Android AI coding & workflow automation workstation. Runs native ARM64 Codex CLI directly on Android (BYOK, no root), operates real apps on an isolated Skydive-class background virtual display, includes a built-in Dot/Muse cloud-computer companion, and ships full self-compiling source inside the APK.
+
 ---
 
 ## 🔌 MCP (Model Context Protocol)
