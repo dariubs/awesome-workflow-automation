@@ -338,6 +338,7 @@ Key stats:
 ---
 
 ## 📊 Data Pipeline & Workflow Orchestration
+- [Image to Excel](https://imagetoexcel.io/) - Layout-aware AI OCR web tool for extracting structured Excel (`.xlsx`) and CSV tables from images, invoices, and scanned PDFs (with [Online OCR](https://imagetoexcel.io/online-ocr) & [MCP companion](https://github.com/wumuzi918-del/ocr-table-audit-mcp)).
 
 > For engineers managing data flows, ETL, scheduled jobs, and complex production pipelines.
 
