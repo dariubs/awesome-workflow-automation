@@ -407,6 +407,7 @@ Key stats:
 - [**Meet OpenClaw**](https://www.vpsbg.eu/blog/meet-openclaw-a-revolution-in-ai-workflow-automation) — VPSBG
 
 ### MCP
+- [**Connect an Ad Library to Claude, ChatGPT or Cursor**](https://maestrogtm.com/b2b-ad-library/connect/) - Search B2B ads through MCP and link each result to its source.
 - [**What is MCP?**](https://cloud.google.com/discover/what-is-model-context-protocol) — Google Cloud
 - [**MCP Nov 2025 Spec Update**](https://workos.com/blog/mcp-2025-11-25-spec-update) — WorkOS
 - [**MCP on Wikipedia**](https://en.wikipedia.org/wiki/Model_Context_Protocol)
