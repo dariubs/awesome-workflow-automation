@@ -347,6 +347,8 @@ Key stats:
 
 - **[Temporal](https://temporal.io/)** — Durable workflow execution platform. Handles retries, timeouts, and long-running distributed workflows reliably.
 
+- **[VSKI](https://vski.ai/)** — Backend server on SQLite with durable workflows, trigger-driven pipelines, cron jobs, and webhooks in one Go binary.
+
 - **[Windmill](https://www.windmill.dev/)** — Open-source platform for building workflows, data pipelines, cron jobs, and scripts from code.
 
 - **[Dagster](https://dagster.io/)** — Data orchestration built around software-defined assets. Strong observability and testing support.
