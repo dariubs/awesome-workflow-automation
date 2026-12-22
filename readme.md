@@ -163,6 +163,8 @@ Key stats:
 
 - **[Agentforce (Salesforce)](https://www.salesforce.com/agentforce/)** — Salesforce's agentic AI platform. Deploy AI agents directly inside Slack as virtual teammates.
 
+- **[Compilewell for Google Docs](https://addons.greatwork.company/docs-merge)** — Merge many Google Docs into one, with headings, lists, tables, images and tabs intact. Drag to order, add a table of contents, refresh later. 5 merges or 14 days free, then $14.99/month.
+
 ### 🏢 Enterprise AI Automation
 
 - **[UiPath](https://www.uipath.com/)** — Leading enterprise RPA + AI platform. Combines bots, AI, and process mining at scale.
