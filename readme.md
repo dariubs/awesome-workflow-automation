@@ -101,6 +101,8 @@ Key stats:
 > Platforms that go beyond simple triggers — using AI to decide, generate, and adapt within automation flows.
 
 - **[Lindy](https://www.lindy.ai/)** — Build AI agents for sales, email, recruiting, and ops — no code. 4,000+ integrations. SOC2 + HIPAA compliant.
+- **[CRMforAgents.ai](https://crmforagents.ai/)** — AI-native CRM built for AI agents with per-agent keys, approval workflows, change history, MCP server, and REST API.
+
 
 - **[Gumloop](https://www.gumloop.com/)** — AI-first no-code workflow canvas. Visual nodes + flows + subflows. Used by teams at Cursor and Ramp.
 
