@@ -94,6 +94,8 @@ Key stats:
 
 - **[Kissflow](https://kissflow.com/)** — Low-code platform with AI natural language workflow creation and predictive workflow optimization.
 
+- **[CheckFlow](https://checkflow.io/)** — Checklist and SOP software that assigns, dates and records every step, with conditional logic, approvals, Zapier, webhooks, a REST API and an MCP server.
+
 ---
 
 ## 🧠 AI-Powered Automation Platforms
