@@ -94,6 +94,8 @@ Key stats:
 
 - **[Kissflow](https://kissflow.com/)** — Low-code platform with AI natural language workflow creation and predictive workflow optimization.
 
+- **[Tickwell for Google Forms](https://addons.greatwork.company/forms-timer)** — Add a time limit to Google Forms quizzes. A countdown students can't reset, answers saved as they go and submitted when time runs out, extra time per student. Free trial, then $9.99/month.
+
 ---
 
 ## 🧠 AI-Powered Automation Platforms
