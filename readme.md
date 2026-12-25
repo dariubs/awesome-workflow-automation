@@ -373,6 +373,8 @@ Key stats:
 
 - **[Monday.com](https://monday.com/)** — Work OS with no-code automations, AI-powered features, and 200+ integrations.
 
+- **[Sajel](https://sajel.om/)** — No-code boards, forms and approvals with trigger-based automations, in English and Arabic (right to left). Has a remote MCP server for AI clients.
+
 ---
 
 ## 🗺️ Visual Mapping & Diagramming
