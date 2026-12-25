@@ -477,6 +477,7 @@ Key stats:
 - 🤖 [**AI Agentic Frameworks Guide**](https://www.agentically.sh/ai-agentic-frameworks/) — Comprehensive framework comparison
 - 📦 [**Product Hunt: AI Agent Automation**](https://www.producthunt.com/categories/ai-agent-automation) — Latest AI agent launches
 - 🌐 [**Firecrawl Blog**](https://www.firecrawl.dev/blog) — Browser agent guides and web automation news
+- 🧩 [**Apify n8n Automation Templates**](https://github.com/kentsmallt/apify-n8n-templates) — Five MIT n8n workflows for email MX/SPF/DMARC lead hygiene, Shopify store intel, website tech and contact extraction, AI-readiness (GEO) audits, and MCP config security checks
 
 ---
 
