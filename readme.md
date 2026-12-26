@@ -334,6 +334,7 @@ Key stats:
 - **Pipedream** — MCP server with 10,000+ tools
 - **Playwright MCP** — Browser automation accessible via MCP
 - **Langflow** — Build and deploy MCP servers visually
+- **[Bump Tools](https://tools.bump.fm/mcp)** — Free remote Streamable HTTP MCP server (`https://tools.bump.fm/api/mcp`) and 8 Agent Skills automating 36 music mastering, LUFS metering, pre-release Track Report, cover art QA, DistroKid royalty CSV auditing, split sheet, and DJ library migration workflows
 
 ---
 
