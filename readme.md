@@ -185,6 +185,8 @@ Key stats:
 
 > Code-first frameworks for building systems where multiple AI agents collaborate.
 
+- **[Alook](https://alook.ai/multiplayer-ai)** ⭐ 1.7K+ stars — Open-source (Apache-2.0) multiplayer team workspace that connects local Claude Code, Codex, and OpenCode agents into shared channels with explicit `@mention` routing and workspace isolation ([GitHub](https://github.com/alookai/alook)).
+
 - **[CrewAI](https://github.com/crewAIInc/crewAI)** ⭐ 32K+ stars — Role-based multi-agent framework. Agents collaborate like a team, each with a defined role. Minimal setup, works without LangChain. Popular for customer service and marketing automation.
 
 - **[LangChain](https://github.com/langchain-ai/langchain)** ⭐ 90K+ stars — The foundational LLM framework. Tools, memory, retrieval, agents, chains. Vast ecosystem and wide adoption.
