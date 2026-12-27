@@ -388,6 +388,7 @@ Key stats:
 ## 📝 Articles & Guides
 
 ### Workflow Automation
+- [**n8n Client Handoff Checklist**](https://pankov-d.github.io/handoff-sheet/sample-guide.html) - A printable example showing who reconnects shared accounts and how to test two sales workflows together.
 - [**Workflow Automation Articles**](https://blog.productivity.directory/tagged/workflow-automation) — The Productivity Blog
 - [**Zapier Automation Basics**](https://zapier.com/blog/how-to-use-zapier/)
 - [**When to Use RPA vs Workflow Automation**](https://www.uipath.com/blog/rpa-vs-workflow-automation) — UiPath
