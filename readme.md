@@ -94,6 +94,8 @@ Key stats:
 
 - **[Kissflow](https://kissflow.com/)** — Low-code platform with AI natural language workflow creation and predictive workflow optimization.
 
+- **[Rowbell for Google Sheets](https://addons.greatwork.company/sheets-change-alerts)** — Rowbell emails you, or posts to Slack, Discord, Google Chat or Microsoft Teams, when something in your Google Sheet changes. Every alert shows the old value, the new value and a link to the row.
+
 ---
 
 ## 🧠 AI-Powered Automation Platforms
