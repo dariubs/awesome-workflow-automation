@@ -94,6 +94,8 @@ Key stats:
 
 - **[Kissflow](https://kissflow.com/)** — Low-code platform with AI natural language workflow creation and predictive workflow optimization.
 
+- **[Scheduled Sheet Reports](https://addons.greatwork.company/sheets-email-reports)** — Email a range, a tab or a whole Google Sheet on a schedule as a table, PDF, Excel or CSV. Pause any report, or stop them all, in one click. Free trial, then $6.99/mo or $59/yr, one account.
+
 ---
 
 ## 🧠 AI-Powered Automation Platforms
