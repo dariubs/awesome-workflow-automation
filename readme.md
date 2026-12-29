@@ -324,6 +324,7 @@ Key stats:
 
 ### Platforms with MCP Support
 
+- [AstraDesk](https://github.com/Moresyl/AstraDesk) - Local MCP server for inspecting windows and automating native Windows apps in a separate desktop session.
 - **Claude / Claude.ai** — MCP client; connect any MCP server to Claude
 - **OpenClaw** — MCP via the skills and tools ecosystem
 - **Zapier** — MCP server; call Zaps from any AI agent
