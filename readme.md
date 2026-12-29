@@ -243,6 +243,8 @@ Key stats:
 
 - **[Firecrawl](https://www.firecrawl.dev/)** — Web data layer for AI agents. Search the web, navigate pages, and extract structured data from any website. Used inside OpenClaw and many agent stacks.
 
+- **[Toolardo Agent](https://github.com/toolardocom/toolardo-agent)** — Agent Skill and CLI for actual browser-based document workflows, including PDF-to-Excel, OCR and spreadsheet cleanup; local mode and an explicitly authorized hosted pilot.
+
 - **[ZenML](https://github.com/zenml-io/zenml)** — MLOps + LLMOps framework. Manages the production lifecycle of agents — the "outer loop" that LangChain and CrewAI leave unaddressed.
 
 ---
