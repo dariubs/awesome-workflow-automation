@@ -334,6 +334,7 @@ Key stats:
 - **Pipedream** — MCP server with 10,000+ tools
 - **Playwright MCP** — Browser automation accessible via MCP
 - **Langflow** — Build and deploy MCP servers visually
+- **[WareRushAI](https://warerushai.com)** — E-commerce workflow automation with Official MCP server (`com.warerushai/warerushai`) for 60+ courier bulk labels, AWB write-back, and automated cross-border fulfillment
 
 ---
 
