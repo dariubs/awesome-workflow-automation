@@ -263,6 +263,8 @@ Key stats:
 
 - **[Perplexity Comet](https://www.perplexity.ai/comet)** — Consumer AI browser (Chromium-based). Autonomous navigation, form filling, email and calendar management, voice control. Launched July 2025.
 
+- **[RegisterHub](https://github.com/waw666waw666/RegisterHub)** ⭐ 1K+ stars — Open-source Python + Playwright framework for multi-step form and account-registration workflow automation, with an autonomous AI agent, plugin-style site adapters, and human-in-the-loop verification handling. Apache-2.0 license.
+
 ### Browser Infrastructure
 
 > Cloud platforms for running browser agents at scale.
