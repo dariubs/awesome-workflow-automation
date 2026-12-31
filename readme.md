@@ -388,6 +388,7 @@ Key stats:
 ## 📝 Articles & Guides
 
 ### Workflow Automation
+- [**Detect Silent n8n Workflow Failures**](https://hollowbeat.com/guides/n8n-workflow-silently-stopped?utm_source=awesome_workflow_automation&utm_medium=directory&utm_campaign=integration_listing) — Guide to detecting n8n workflows that stop running or finish without doing any work.
 - [**Workflow Automation Articles**](https://blog.productivity.directory/tagged/workflow-automation) — The Productivity Blog
 - [**Zapier Automation Basics**](https://zapier.com/blog/how-to-use-zapier/)
 - [**When to Use RPA vs Workflow Automation**](https://www.uipath.com/blog/rpa-vs-workflow-automation) — UiPath
