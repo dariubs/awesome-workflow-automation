@@ -94,6 +94,8 @@ Key stats:
 
 - **[Kissflow](https://kissflow.com/)** — Low-code platform with AI natural language workflow creation and predictive workflow optimization.
 
+- **[Foliowell: PDF Invoices & Documents](https://greatwork.company/apps/foliowell-for-wix)** — Foliowell turns Wix orders, form entries and bookings into PDFs in your own Word layout: invoices, packing slips, certificates. Your own numbering, tax lines and automations are included.
+
 ---
 
 ## 🧠 AI-Powered Automation Platforms
