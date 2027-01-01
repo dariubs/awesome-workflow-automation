@@ -219,6 +219,8 @@ Key stats:
 
 - **[Langflow](https://github.com/langflow-ai/langflow)** ⭐ 42K+ stars — Visual builder for LLM apps and MCP servers. Python-based, 100+ integrations, strong RAG pipeline support. Backed by DataStax.
 
+- **[Veselo AI](https://veselo.ai/en/)** — Unified OpenAI & Anthropic API gateway (306+ models across text, video, image, TTS, STT, embeddings, and rerank) plus a keyless OAuth 2.1 remote MCP server for n8n, Make, OpenCode, and agent workflows.
+
 - **[Flowise](https://github.com/FlowiseAI/Flowise)** ⭐ 30K+ stars — Drag-and-drop LLM flow builder using LangChain. Chatflow, Agentflow, and Assistant builders. 100+ model and vector DB integrations.
 
 - **[LlamaIndex](https://github.com/run-llama/llama_index)** ⭐ 36K+ stars — Data framework for LLM apps. Best-in-class RAG pipelines, retrieval, and observability/evals.
