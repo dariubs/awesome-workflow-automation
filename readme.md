@@ -94,6 +94,8 @@ Key stats:
 
 - **[Kissflow](https://kissflow.com/)** — Low-code platform with AI natural language workflow creation and predictive workflow optimization.
 
+- **[Rowcode for Google Sheets](https://addons.greatwork.company/sheets-bulk-qr)** — Turn every Google Sheets row into a QR code or barcode, placed in the row. Made inside Google, never expire. Print Avery labels or download PNGs. 100-code trial, then $39/year or $4.99/month.
+
 ---
 
 ## 🧠 AI-Powered Automation Platforms
